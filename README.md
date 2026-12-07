@@ -1,70 +1,213 @@
 
-# Hi, I'm Yasmine Khedhri 👋
+<div align="center">
 
-### AI & Software Developer | M.Sc. Data Science Student
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:805AD5,100:E9A8F2&height=220&section=header&text=Yasmine%20Khedhri&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Software%20Developer&descAlignY=58&descSize=20"/>
 
-I'm a Computer Science graduate currently pursuing a Master's
-degree in Data Science at Anhalt University of Applied Sciences,
-Germany.
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=B794F4&center=true&vCenter=true&width=650&lines=M.Sc.+Data+Science+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Software;Turning+Data+into+Solutions" alt="Typing SVG" />
+</a>
 
-My interests lie at the intersection of Artificial Intelligence,
-Machine Learning and Software Engineering, with hands-on
-experience in industrial document processing, application
-development and embedded systems.
+<br>
 
-## Technical Focus
+<a href="https://www.linkedin.com/in/yasmine-khedhri/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-805AD5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-- Artificial Intelligence & Machine Learning
-- Document AI & Intelligent Information Extraction
-- Computer Vision & Deep Learning
-- Software Development & System Integration
-- Data Analysis & Visualization
+<img src="https://komarev.com/ghpvc/?username=Yasminekhedri&label=Profile%20Views&color=805AD5&style=for-the-badge"/>
 
-## Technical Skills
+</div>
 
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, Java, C++, SQL |
-| AI & ML | PyTorch, Hugging Face, DONUT, OpenCV |
-| Data Science | Pandas, NumPy, Jupyter |
-| Software Development | Spring Boot, Flask, Angular, PyQt |
-| Databases | PostgreSQL, SQL Server, MySQL |
-| Tools | Git, Docker, Linux, Pytest |
-| Embedded & IoT | ESP32, STM32, Arduino, Raspberry Pi |
+---
 
-## Selected Project Experience
+## 💜 About Me
 
-- **Industrial Document AI:** AI-powered document processing
-  using DONUT, fine-tuning, human-in-the-loop validation
-  and relational database integration.
+<img align="right" width="290" src="./assets/coding-girl.png" alt="Girl coding"/>
 
-- **GPS Test Automation:** Python desktop application,
-  real-time data visualization and hardware integration.
+I'm **Yasmine**, a Computer Science graduate and
+M.Sc. Data Science student at Anhalt University
+of Applied Sciences, Germany.
 
-- **Face Recognition Access Control:** Computer vision
-  system using Python, OpenCV and Raspberry Pi.
+I enjoy building intelligent software that connects
+artificial intelligence with real-world applications.
 
-- **Smart Greenhouse:** IoT-based monitoring and automation
-  using sensors and Arduino.
+- 🎓 Pursuing my Master's in Data Science
+- 🧠 Passionate about AI, Machine Learning & Deep Learning
+- 📄 Experienced in industrial Document AI
+- 💻 Background in Software Engineering & Embedded Systems
+- 🌱 Continuously learning and exploring new technologies
+- 📍 Based in Köthen, Germany
 
-## Education
+<br clear="both"/>
 
-- M.Sc. Data Science — Anhalt University of Applied Sciences
-  (2026–Present)
-- B.Sc. Computer Science — Microcomputer Engineering
-  and Embedded Systems (2021–2024)
+<div align="center">
 
-## Languages
+*"From data to intelligence, from ideas to solutions."*
 
-- Arabic — Native
-- French — C2
-- German — C1
-- English — C1
+</div>
 
-## Connect with Me
+---
 
-- [LinkedIn](https://www.linkedin.com/in/yasmine-khedhri/)
-- Based in Köthen, Germany
+## 🛠️ My Tech Toolbox
 
-Open to working student and internship opportunities
-in AI, Data Science and Software Development.
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,dart&theme=dark"/>
+
+### 🧠 Artificial Intelligence & Data Science
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### 🌐 Software Development
+
+<img src="https://skillicons.dev/icons?i=spring,flask,angular,flutter,html,css&theme=dark"/>
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,firebase&theme=dark"/>
+
+### ⚙️ Tools & Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,arduino,raspberrypi&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 Selected Project Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 Industrial Document AI
+
+AI-powered industrial document processing developed
+as part of a master's project in cooperation with
+Woodward GmbH.
+
+- DONUT model integration
+- Model fine-tuning
+- Human-in-the-loop validation
+- Database integration
+
+`Python` `PyTorch` `Transformers` `SQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛰️ GPS Test Automation
+
+Software solution for automated GPS testing
+and real-time data visualization.
+
+- Desktop application
+- Web administration interface
+- Hardware and software integration
+
+`Python` `PyQt` `Spring Boot` `ESP32`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👁️ Face Recognition Access Control
+
+Computer vision system designed for automated
+access control using facial recognition.
+
+`Python` `OpenCV` `Raspberry Pi` `Arduino`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 Smart Greenhouse
+
+IoT-based automation system for monitoring
+and controlling greenhouse conditions.
+
+`C++` `Arduino` `IoT` `Sensors`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 Areas of Interest
+
+<div align="center">
+
+![AI](https://img.shields.io/badge/Artificial%20Intelligence-805AD5?style=flat-square)
+![ML](https://img.shields.io/badge/Machine%20Learning-9F7AEA?style=flat-square)
+![DL](https://img.shields.io/badge/Deep%20Learning-B794F4?style=flat-square)
+![Document AI](https://img.shields.io/badge/Document%20AI-D6BCFA?style=flat-square&logoColor=black)
+![CV](https://img.shields.io/badge/Computer%20Vision-667EEA?style=flat-square)
+![Software](https://img.shields.io/badge/Software%20Engineering-ED64A6?style=flat-square)
+![IoT](https://img.shields.io/badge/Embedded%20Systems%20%26%20IoT-4299E1?style=flat-square)
+
+</div>
+
+---
+
+## 🎓 Education
+
+| Degree | Institution | Period |
+|---|---|---|
+| M.Sc. Data Science | Anhalt University of Applied Sciences, Germany | 2026 – Present |
+| B.Sc. Computer Science – Microcomputer Engineering & Embedded Systems | Higher Institute of Multimedia Arts of Manouba, Tunisia | 2021 – 2024 |
+
+---
+
+## 🌍 Languages
+
+<div align="center">
+
+![Arabic](https://img.shields.io/badge/Arabic-Native-805AD5?style=for-the-badge)
+![French](https://img.shields.io/badge/French-C2-9F7AEA?style=for-the-badge)
+![German](https://img.shields.io/badge/German-C1-B794F4?style=for-the-badge)
+![English](https://img.shields.io/badge/English-C1-667EEA?style=for-the-badge)
+
+</div>
+
+---
+
+## 📊 My GitHub Journey
+
+<div align="center">
+
+<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yasminekhedri&bg_color=0d1117&color=b794f4&line=9f7aea&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+## 💌 Let's Connect
+
+<div align="center">
+
+I'm open to exchanging ideas, collaborating on
+interesting projects and exploring new opportunities
+in AI, Data Science and Software Engineering.
+
+<a href="https://www.linkedin.com/in/yasmine-khedhri/">
+<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-805AD5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Yasminekhedri">
+<img src="https://img.shields.io/badge/Follow%20on%20GitHub-17152B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+**Thanks for stopping by! 💜**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:805AD5,100:E9A8F2&height=120&section=footer"/>
+
+</div>
