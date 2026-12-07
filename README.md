@@ -24,12 +24,15 @@
 
 <img align="right" width="290" src="./assets/coding-girl.png" alt="Girl coding"/>
 
-I'm **Yasmine**, a Computer Science graduate and
-M.Sc. Data Science student at Anhalt University
+
+I'm **Yasmine**, a Computer Science graduate specializing in
+**Microcomputer Engineering and Embedded Systems**, currently
+pursuing an **M.Sc. in Data Science** at Anhalt University
 of Applied Sciences, Germany.
 
-I enjoy building intelligent software that connects
-artificial intelligence with real-world applications.
+I enjoy building intelligent software that bridges
+**Artificial Intelligence, Software Engineering and Embedded Systems**
+to solve real-world challenges.
 
 - 🎓 Pursuing my Master's in Data Science
 - 🧠 Passionate about AI, Machine Learning & Deep Learning
