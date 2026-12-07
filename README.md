@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:805AD5,100:E9A8F2&height=220&section=header&text=Yasmine%20Khedhri&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Software%20Developer&descAlignY=58&descSize=20"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Yasmine%20Khedhri&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20and%20Software%20Developer&descAlignY=60&descSize=20" alt="Yasmine Khedhri"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=B794F4&center=true&vCenter=true&width=650&lines=M.Sc.+Data+Science+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Software;Turning+Data+into+Solutions" alt="Typing SVG" />
