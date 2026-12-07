@@ -219,6 +219,11 @@ in AI, Data Science and Software Engineering.
 <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-805AD5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
+
+<a href="https://yasmine-portfolio-psi.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore-805AD5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+
 <a href="https://github.com/Yasminekhedri">
 <img src="https://img.shields.io/badge/Follow%20on%20GitHub-17152B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
