@@ -183,15 +183,25 @@ and controlling greenhouse conditions.
 ---
 
 
-## 📊 My GitHub Journey
+
+## ✨ Currently Exploring
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Yasminekhedri&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+![Document AI](https://img.shields.io/badge/Document_AI-805AD5?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-9F7AEA?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-ED64A6?style=for-the-badge)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasminekhedri&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</div>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Yasminekhedri&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+- 🧠 Intelligent document processing and information extraction
+- 🔬 Deep learning and model fine-tuning
+- 💻 Building intelligent and reliable software applications
+- 🚀 Developing my technical project portfolio
+
+<div align="center">
+
+*Always learning. Always building. Always evolving.*
 
 </div>
 
