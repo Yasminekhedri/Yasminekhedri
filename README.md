@@ -182,11 +182,16 @@ and controlling greenhouse conditions.
 
 ---
 
+
 ## 📊 My GitHub Journey
 
 <div align="center">
 
-<img width="70%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yasminekhedri&bg_color=0d1117&color=b794f4&line=9f7aea&point=ffffff&area=true&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Yasminekhedri&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasminekhedri&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=Yasminekhedri&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
